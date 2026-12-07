@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat grupal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f5f4ed;
+            font-family: Arial, sans-serif;
+            color: #303a38;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 650px;
+            background: #fff;
+            border: 1px solid #d2d8d5;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        header {
+            background: #527f73;
+            color: white;
+            padding: 25px 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        main {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            background: #eeede4;
+        }
+
+        a {
+            display: block;
+            width: fit-content;
+            padding: 14px 20px;
+            border-radius: 12px;
+            background: white;
+            color: #303a38;
+            text-decoration: none;
+            font-size: 16px;
+            border: 1px solid #e1e1dc;
+            transition: background 0.2s;
+        }
+
+        a:hover {
+            background: #dcece7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Chat grupal</h1>
+        </header>
+
+        <main>
+            <p>Maqueta de chat con libreto a usar embebido en formulario de LimeSurvey</p>
+              
+            <a href="control.html">Control</a>
+            <a href="norma_activa.html">Activa</a>
+        </main>
+
+    </div>
+
+</body>
+</html>
